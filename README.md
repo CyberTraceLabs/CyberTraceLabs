@@ -1,47 +1,55 @@
 # 🛡️ Cyber Trace Labs
 
-## Professional Cybersecurity & Web Application Security Research
+## Advanced Web Security & Vulnerability Research
 
-Cyber Trace Labs is a security-focused initiative dedicated to improving the security posture of modern web applications and digital platforms.
+Cyber Trace Labs is a cybersecurity-focused initiative specializing in real-world web application security testing and vulnerability research.
 
-We specialize in:
+We help organizations identify and remediate security weaknesses before they can be exploited.
 
-- Web Application Security Testing
-- Vulnerability Assessment
+---
+
+## 🔍 Core Expertise
+
+- Web Application Security Assessment
+- Manual Penetration Testing
 - Bug Bounty Research
-- Secure Code Review
-- OWASP Top 10 Analysis
-- RCE / SSTI / Authentication Testing
+- Authentication & Authorization Testing
+- RCE / SSTI / Logic Vulnerabilities
+- OWASP Top 10 Coverage
+- Secure Architecture Review
 
 ---
 
-## 🔍 Our Approach
+## 🧠 Methodology
 
-- Manual-first security testing methodology  
-- Real-world attack simulation  
-- Ethical and responsible disclosure  
-- Structured reporting with clear remediation guidance  
+- Manual-first approach
+- Realistic attack simulation
+- Responsible disclosure practices
+- Structured reporting with clear remediation guidance
+- Security-focused analysis
 
 ---
 
-## 📊 What You Will Find Here
+## 📂 Public Resources
 
-- Security research notes  
-- Vulnerability writeups (educational)  
-- Sample security reports  
-- Tools and automation scripts  
-- Learning resources  
+This repository contains:
+- Security research notes
+- Educational writeups
+- Sample report templates
+- Security tools & scripts
+- Learning materials
 
 ---
 
 ## 🎯 Mission
 
-To help organizations identify security weaknesses before attackers do, and to promote secure development practices worldwide.
+To strengthen digital security standards and support organizations in building secure and resilient systems.
 
 ---
 
-## 📫 Contact
+## 📬 Contact & Collaboration
 
-For collaboration or security-related discussions:  
 Email: your-email@example.com  
-LinkedIn: (add your link here)
+LinkedIn: add-your-link-here  
+
+Open to security collaborations and professional opportunities.
