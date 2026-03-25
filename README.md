@@ -49,7 +49,7 @@ To strengthen digital security standards and support organizations in building s
 
 ## 📬 Contact & Collaboration
 
-Email: your-email@example.com  
+Email: cybertracelabs@gmail.com 
 LinkedIn: add-your-link-here  
 
 Open to security collaborations and professional opportunities.
